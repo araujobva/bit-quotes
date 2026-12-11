@@ -34,8 +34,8 @@ public class VJFrameMain extends javax.swing.JFrame {
         setLocationRelativeTo(null);
         this.user = userObj.getName();
         this.userObj = userObj;
-        jTextField2.setText(this.user);
-        jTextField3.setText(Long.toString(this.quoteCount));
+        jTextFieldUserName.setText(this.user);
+        jTextFieldjLabelSearchAccountant.setText(Long.toString(this.quoteCount));
         //this.setExtendedState(MAXIMIZED_BOTH); // Para abrir maximizado
 //        jTable1.getColumnModel().getColumn(1).setPreferredWidth(630); // Modificando o tamanho da coluna da citação
 //        jTable1.getColumnModel().getColumn(2).setPreferredWidth(300); // Modificando o tamanho da coluna do livro
@@ -56,25 +56,25 @@ public class VJFrameMain extends javax.swing.JFrame {
         buttonGroup1 = new javax.swing.ButtonGroup();
         jMenu3 = new javax.swing.JMenu();
         jPanel1 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
-        jTextField1 = new javax.swing.JTextField();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jButton5 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
-        jButton7 = new javax.swing.JButton();
+        jLabelSearchImage = new javax.swing.JLabel();
+        jTextFieldSearch = new javax.swing.JTextField();
+        jButtonSearch = new javax.swing.JButton();
+        jButtonAdd = new javax.swing.JButton();
+        jButtonDelete = new javax.swing.JButton();
+        jButtonSeeQuote = new javax.swing.JButton();
+        jButtonExit = new javax.swing.JButton();
+        jButtonBackUp = new javax.swing.JButton();
         jPanel2 = new javax.swing.JPanel();
-        jTextField2 = new javax.swing.JTextField();
-        jButton8 = new javax.swing.JButton();
-        jRadioButton1 = new javax.swing.JRadioButton();
-        jRadioButton2 = new javax.swing.JRadioButton();
+        jTextFieldUserName = new javax.swing.JTextField();
+        jButtonLogOut = new javax.swing.JButton();
+        jRadioButtonBook = new javax.swing.JRadioButton();
+        jRadioButtonQuote = new javax.swing.JRadioButton();
         jScrollPane2 = new javax.swing.JScrollPane();
-        jTable1 = new javax.swing.JTable();
-        jButton9 = new javax.swing.JButton();
-        jLabel2 = new javax.swing.JLabel();
-        jTextField3 = new javax.swing.JTextField();
-        jMenuBar1 = new javax.swing.JMenuBar();
+        jTable = new javax.swing.JTable();
+        jButtonManageBook = new javax.swing.JButton();
+        jLabelSearchAccountant = new javax.swing.JLabel();
+        jTextFieldjLabelSearchAccountant = new javax.swing.JTextField();
+        jMenuBar = new javax.swing.JMenuBar();
         jMenu1 = new javax.swing.JMenu();
         jMenuItem1 = new javax.swing.JMenuItem();
         jMenuItem2 = new javax.swing.JMenuItem();
@@ -92,95 +92,95 @@ public class VJFrameMain extends javax.swing.JFrame {
 
         jPanel1.setBackground(new java.awt.Color(252, 252, 252));
 
-        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/search.png"))); // NOI18N
+        jLabelSearchImage.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/search.png"))); // NOI18N
 
-        jTextField1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jTextField1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jTextFieldSearch.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jTextFieldSearch.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jTextField1KeyPressed(evt);
+                jTextFieldSearchKeyPressed(evt);
             }
         });
 
-        jButton1.setBackground(new java.awt.Color(252, 252, 252));
-        jButton1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton1.setText("Pesquisar");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
+        jButtonSearch.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonSearch.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonSearch.setText("Pesquisar");
+        jButtonSearch.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
+                jButtonSearchActionPerformed(evt);
             }
         });
-        jButton1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonSearch.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton1KeyPressed(evt);
+                jButtonSearchKeyPressed(evt);
             }
         });
 
-        jButton2.setBackground(new java.awt.Color(252, 252, 252));
-        jButton2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/add.png"))); // NOI18N
-        jButton2.setText("Adicionar");
-        jButton2.addActionListener(new java.awt.event.ActionListener() {
+        jButtonAdd.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonAdd.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonAdd.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/add.png"))); // NOI18N
+        jButtonAdd.setText("Adicionar");
+        jButtonAdd.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton2ActionPerformed(evt);
+                jButtonAddActionPerformed(evt);
             }
         });
 
-        jButton3.setBackground(new java.awt.Color(252, 252, 252));
-        jButton3.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/delete.png"))); // NOI18N
-        jButton3.setText("Excluir");
-        jButton3.addActionListener(new java.awt.event.ActionListener() {
+        jButtonDelete.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonDelete.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonDelete.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/delete.png"))); // NOI18N
+        jButtonDelete.setText("Excluir");
+        jButtonDelete.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton3ActionPerformed(evt);
+                jButtonDeleteActionPerformed(evt);
             }
         });
 
-        jButton5.setBackground(new java.awt.Color(252, 252, 252));
-        jButton5.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton5.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/see.png"))); // NOI18N
-        jButton5.setText("Ver ou Editar");
-        jButton5.addActionListener(new java.awt.event.ActionListener() {
+        jButtonSeeQuote.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonSeeQuote.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonSeeQuote.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/see.png"))); // NOI18N
+        jButtonSeeQuote.setText("Ver ou Editar");
+        jButtonSeeQuote.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton5ActionPerformed(evt);
+                jButtonSeeQuoteActionPerformed(evt);
             }
         });
 
-        jButton6.setBackground(new java.awt.Color(252, 252, 252));
-        jButton6.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton6.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/exit.png"))); // NOI18N
-        jButton6.setText("Sair");
-        jButton6.addActionListener(new java.awt.event.ActionListener() {
+        jButtonExit.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonExit.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonExit.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/exit.png"))); // NOI18N
+        jButtonExit.setText("Sair");
+        jButtonExit.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton6ActionPerformed(evt);
+                jButtonExitActionPerformed(evt);
             }
         });
 
-        jButton7.setBackground(new java.awt.Color(252, 252, 252));
-        jButton7.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton7.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/backup.png"))); // NOI18N
-        jButton7.setText("BackUp");
-        jButton7.addActionListener(new java.awt.event.ActionListener() {
+        jButtonBackUp.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonBackUp.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonBackUp.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/backup.png"))); // NOI18N
+        jButtonBackUp.setText("BackUp");
+        jButtonBackUp.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton7ActionPerformed(evt);
+                jButtonBackUpActionPerformed(evt);
             }
         });
 
         jPanel2.setBackground(new java.awt.Color(0, 0, 51));
 
-        jTextField2.setEditable(false);
-        jTextField2.setBackground(new java.awt.Color(252, 252, 252));
-        jTextField2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jTextField2.addActionListener(new java.awt.event.ActionListener() {
+        jTextFieldUserName.setEditable(false);
+        jTextFieldUserName.setBackground(new java.awt.Color(252, 252, 252));
+        jTextFieldUserName.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jTextFieldUserName.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTextField2ActionPerformed(evt);
+                jTextFieldUserNameActionPerformed(evt);
             }
         });
 
-        jButton8.setBackground(new java.awt.Color(252, 252, 252));
-        jButton8.setText("LogOut");
-        jButton8.addActionListener(new java.awt.event.ActionListener() {
+        jButtonLogOut.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonLogOut.setText("LogOut");
+        jButtonLogOut.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton8ActionPerformed(evt);
+                jButtonLogOutActionPerformed(evt);
             }
         });
 
@@ -190,37 +190,37 @@ public class VJFrameMain extends javax.swing.JFrame {
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, 162, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(jTextFieldUserName, javax.swing.GroupLayout.PREFERRED_SIZE, 162, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jButton8)
+                .addComponent(jButtonLogOut)
                 .addContainerGap())
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addComponent(jButton8))
+                .addComponent(jTextFieldUserName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(jButtonLogOut))
         );
 
-        jRadioButton1.setBackground(new java.awt.Color(252, 252, 252));
-        buttonGroup1.add(jRadioButton1);
-        jRadioButton1.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
-        jRadioButton1.setSelected(true);
-        jRadioButton1.setText("Livro");
+        jRadioButtonBook.setBackground(new java.awt.Color(252, 252, 252));
+        buttonGroup1.add(jRadioButtonBook);
+        jRadioButtonBook.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
+        jRadioButtonBook.setSelected(true);
+        jRadioButtonBook.setText("Livro");
 
-        jRadioButton2.setBackground(new java.awt.Color(252, 252, 252));
-        buttonGroup1.add(jRadioButton2);
-        jRadioButton2.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
-        jRadioButton2.setText("Citação");
-        jRadioButton2.addActionListener(new java.awt.event.ActionListener() {
+        jRadioButtonQuote.setBackground(new java.awt.Color(252, 252, 252));
+        buttonGroup1.add(jRadioButtonQuote);
+        jRadioButtonQuote.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
+        jRadioButtonQuote.setText("Citação");
+        jRadioButtonQuote.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jRadioButton2ActionPerformed(evt);
+                jRadioButtonQuoteActionPerformed(evt);
             }
         });
 
-        jTable1.setBackground(new java.awt.Color(252, 252, 252));
-        jTable1.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
-        jTable1.setModel(new javax.swing.table.DefaultTableModel(
+        jTable.setBackground(new java.awt.Color(252, 252, 252));
+        jTable.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
+        jTable.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
 
             },
@@ -236,23 +236,23 @@ public class VJFrameMain extends javax.swing.JFrame {
                 return canEdit [columnIndex];
             }
         });
-        jScrollPane2.setViewportView(jTable1);
+        jScrollPane2.setViewportView(jTable);
 
-        jButton9.setBackground(new java.awt.Color(252, 252, 252));
-        jButton9.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton9.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/manager.png"))); // NOI18N
-        jButton9.setText("Gerenciar Livros");
-        jButton9.addActionListener(new java.awt.event.ActionListener() {
+        jButtonManageBook.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonManageBook.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonManageBook.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/bitquotes/img/manager.png"))); // NOI18N
+        jButtonManageBook.setText("Gerenciar Livros");
+        jButtonManageBook.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton9ActionPerformed(evt);
+                jButtonManageBookActionPerformed(evt);
             }
         });
 
-        jLabel2.setFont(new java.awt.Font("Arial", 0, 13)); // NOI18N
-        jLabel2.setText("Total de pesquisas encontradas:");
+        jLabelSearchAccountant.setFont(new java.awt.Font("Arial", 0, 13)); // NOI18N
+        jLabelSearchAccountant.setText("Total de pesquisas encontradas:");
 
-        jTextField3.setEditable(false);
-        jTextField3.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        jTextFieldjLabelSearchAccountant.setEditable(false);
+        jTextFieldjLabelSearchAccountant.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -263,33 +263,33 @@ public class VJFrameMain extends javax.swing.JFrame {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jScrollPane2)
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(jLabel1)
+                        .addComponent(jLabelSearchImage)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(jTextField1)
+                                .addComponent(jTextFieldSearch)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jButton1))
+                                .addComponent(jButtonSearch))
                             .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(jLabel2)
+                                .addComponent(jLabelSearchAccountant)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jTextField3, javax.swing.GroupLayout.PREFERRED_SIZE, 82, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                .addComponent(jTextFieldjLabelSearchAccountant, javax.swing.GroupLayout.PREFERRED_SIZE, 82, javax.swing.GroupLayout.PREFERRED_SIZE)))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jRadioButton2)
-                            .addComponent(jRadioButton1)))
+                            .addComponent(jRadioButtonQuote)
+                            .addComponent(jRadioButtonBook)))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(jButton2)
+                        .addComponent(jButtonAdd)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton3)
+                        .addComponent(jButtonDelete)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton5)
+                        .addComponent(jButtonSeeQuote)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton9)
+                        .addComponent(jButtonManageBook)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 277, Short.MAX_VALUE)
-                        .addComponent(jButton7)
+                        .addComponent(jButtonBackUp)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton6)))
+                        .addComponent(jButtonExit)))
                 .addContainerGap())
             .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
@@ -300,35 +300,35 @@ public class VJFrameMain extends javax.swing.JFrame {
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGap(19, 19, 19)
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(jButton1))
+                            .addComponent(jTextFieldSearch, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jButtonSearch))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(jLabel2)
-                            .addComponent(jTextField3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addComponent(jLabelSearchAccountant)
+                            .addComponent(jTextFieldjLabelSearchAccountant, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addContainerGap()
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(jRadioButton1)
+                                .addComponent(jRadioButtonBook)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jRadioButton2))
-                            .addComponent(jLabel1))))
+                                .addComponent(jRadioButtonQuote))
+                            .addComponent(jLabelSearchImage))))
                 .addGap(18, 18, 18)
                 .addComponent(jScrollPane2, javax.swing.GroupLayout.DEFAULT_SIZE, 499, Short.MAX_VALUE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton2)
-                    .addComponent(jButton3)
-                    .addComponent(jButton5)
-                    .addComponent(jButton6)
-                    .addComponent(jButton7)
-                    .addComponent(jButton9))
+                    .addComponent(jButtonAdd)
+                    .addComponent(jButtonDelete)
+                    .addComponent(jButtonSeeQuote)
+                    .addComponent(jButtonExit)
+                    .addComponent(jButtonBackUp)
+                    .addComponent(jButtonManageBook))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
         );
 
-        jMenuBar1.setBackground(new java.awt.Color(252, 252, 252));
+        jMenuBar.setBackground(new java.awt.Color(252, 252, 252));
 
         jMenu1.setText("Arquivos");
         jMenu1.setFont(new java.awt.Font("Arial", 0, 13)); // NOI18N
@@ -360,7 +360,7 @@ public class VJFrameMain extends javax.swing.JFrame {
         });
         jMenu1.add(jMenuItem3);
 
-        jMenuBar1.add(jMenu1);
+        jMenuBar.add(jMenu1);
 
         jMenu2.setText("Gerenciamento");
         jMenu2.setFont(new java.awt.Font("Arial", 0, 13)); // NOI18N
@@ -383,7 +383,7 @@ public class VJFrameMain extends javax.swing.JFrame {
         });
         jMenu2.add(jMenuItem5);
 
-        jMenuBar1.add(jMenu2);
+        jMenuBar.add(jMenu2);
 
         jMenu4.setText("Ajuda");
         jMenu4.setFont(new java.awt.Font("Arial", 0, 13)); // NOI18N
@@ -392,9 +392,9 @@ public class VJFrameMain extends javax.swing.JFrame {
         jMenuItem6.setText("Sobre");
         jMenu4.add(jMenuItem6);
 
-        jMenuBar1.add(jMenu4);
+        jMenuBar.add(jMenu4);
 
-        setJMenuBar(jMenuBar1);
+        setJMenuBar(jMenuBar);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -410,67 +410,67 @@ public class VJFrameMain extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton6ActionPerformed
+    private void jButtonExitActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonExitActionPerformed
         System.exit(0); // Fecha o software
-    }//GEN-LAST:event_jButton6ActionPerformed
+    }//GEN-LAST:event_jButtonExitActionPerformed
 
-    private void jTextField2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextField2ActionPerformed
+    private void jTextFieldUserNameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextFieldUserNameActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTextField2ActionPerformed
+    }//GEN-LAST:event_jTextFieldUserNameActionPerformed
 
-    private void jButton8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton8ActionPerformed
+    private void jButtonLogOutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonLogOutActionPerformed
         dispose();
         VJFrameAuthentication authentication = new VJFrameAuthentication();
         authentication.setVisible(true);
-    }//GEN-LAST:event_jButton8ActionPerformed
+    }//GEN-LAST:event_jButtonLogOutActionPerformed
 
-    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
-        VJFrameAddQuote screen = new VJFrameAddQuote(jTextField2.getText());
+    private void jButtonAddActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonAddActionPerformed
+        VJFrameAddQuote screen = new VJFrameAddQuote(jTextFieldUserName.getText());
         screen.setVisible(true);
-    }//GEN-LAST:event_jButton2ActionPerformed
+    }//GEN-LAST:event_jButtonAddActionPerformed
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        DefaultTableModel tableModel = (DefaultTableModel) jTable1.getModel(); // Pegando o modelo da tabela (Quantidade de Linhas, Colunas etc)
+    private void jButtonSearchActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonSearchActionPerformed
+        DefaultTableModel tableModel = (DefaultTableModel) jTable.getModel(); // Pegando o modelo da tabela (Quantidade de Linhas, Colunas etc)
         tableModel.setRowCount(0); // Reseta a tabela, pois se não tiver essa linha, as pesquisas vão se acumulando, se repetindo
-        if(jRadioButton1.isSelected()) { 
-            this.quoteList = CSearchQuote.searchQuoteBookName(this.user, jTextField1.getText().trim());
+        if(jRadioButtonBook.isSelected()) { 
+            this.quoteList = CSearchQuote.searchQuoteBookName(this.user, jTextFieldSearch.getText().trim());
             this.quoteCount = 0;
-            jTextField3.setText(Long.toString(this.quoteCount));
+            jTextFieldjLabelSearchAccountant.setText(Long.toString(this.quoteCount));
             for(int i = 0; i < this.quoteList.size(); i++) {
                 tableModel.addRow(new Object[]{this.quoteList.get(i).getQuote(), this.quoteList.get(i).getName(), this.quoteList.get(i).getBookPage()});
                 this.quoteCount++;
-                jTextField3.setText(Long.toString(this.quoteCount));
+                jTextFieldjLabelSearchAccountant.setText(Long.toString(this.quoteCount));
             }
         } else {
-            this.quoteList = CSearchQuote.searchQuote(jTextField2.getText().trim(), jTextField1.getText().trim());
+            this.quoteList = CSearchQuote.searchQuote(jTextFieldUserName.getText().trim(), jTextFieldSearch.getText().trim());
             this.quoteCount = 0;
-            jTextField3.setText(Long.toString(this.quoteCount));
+            jTextFieldjLabelSearchAccountant.setText(Long.toString(this.quoteCount));
             for(int i = 0; i < quoteList.size(); i++) {
                 tableModel.addRow(new Object[]{this.quoteList.get(i).getQuote(), this.quoteList.get(i).getName(), this.quoteList.get(i).getBookPage()});
                 this.quoteCount++;
-                jTextField3.setText(Long.toString(this.quoteCount));
+                jTextFieldjLabelSearchAccountant.setText(Long.toString(this.quoteCount));
             }
         }
-    }//GEN-LAST:event_jButton1ActionPerformed
+    }//GEN-LAST:event_jButtonSearchActionPerformed
 
-    private void jRadioButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButton2ActionPerformed
+    private void jRadioButtonQuoteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jRadioButtonQuoteActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jRadioButton2ActionPerformed
+    }//GEN-LAST:event_jRadioButtonQuoteActionPerformed
 
-    private void jButton9ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton9ActionPerformed
+    private void jButtonManageBookActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonManageBookActionPerformed
         VJFrameManageBook screen = new VJFrameManageBook(this.user);
         screen.savePointer(mainPointer);
         screen.setVisible(true);
-    }//GEN-LAST:event_jButton9ActionPerformed
+    }//GEN-LAST:event_jButtonManageBookActionPerformed
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void jButtonDeleteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonDeleteActionPerformed
         if (confirmationButton()) {
-            int selectedRow = jTable1.getSelectedRow(); //Pegando a linha selecionada.
+            int selectedRow = jTable.getSelectedRow(); //Pegando a linha selecionada.
             if (selectedRow == -1) {
                 JOptionPane.showMessageDialog(null, "Seleciona uma citação para excluir!", "ERRO!", JOptionPane.ERROR_MESSAGE);
             } else {
                 int column = 0; //Pegando a coluna da linha selecionada, nesse caso eu travei na coluna 0 que é a da Citação.
-                Object valueField = jTable1.getValueAt(selectedRow, column);
+                Object valueField = jTable.getValueAt(selectedRow, column);
                 int id = searchIdQuote((String) valueField);
                 boolean verification = CDeleteQuote.deleteQuote(id);
                 if (verification) {
@@ -479,10 +479,10 @@ public class VJFrameMain extends javax.swing.JFrame {
                 }
             }
         }
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_jButtonDeleteActionPerformed
 
     public void clickButton() {
-        jButton1ActionPerformed(null); // Chamando o botão de pesquisa para atualizar a jTable 
+        jButtonSearchActionPerformed(null); // Chamando o botão de pesquisa para atualizar a jTable 
     }
     
     private boolean confirmationButton() {
@@ -516,70 +516,70 @@ public class VJFrameMain extends javax.swing.JFrame {
         return -1;
     }
     
-    private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5ActionPerformed
-        int selectedRow = jTable1.getSelectedRow(); //Pegando a linha selecionada, se nenhuma linha for selecionada o valor será -1.
+    private void jButtonSeeQuoteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonSeeQuoteActionPerformed
+        int selectedRow = jTable.getSelectedRow(); //Pegando a linha selecionada, se nenhuma linha for selecionada o valor será -1.
         if(selectedRow == -1) {
             JOptionPane.showMessageDialog(null,"Seleciona uma citação para ver ou editar!","ERRO!",JOptionPane.ERROR_MESSAGE);
         }else {
             MQuote quote = new MQuote();
-            Object qQuote = jTable1.getValueAt(selectedRow, 0); // Fixando a coluna 0 que é a citação
+            Object qQuote = jTable.getValueAt(selectedRow, 0); // Fixando a coluna 0 que é a citação
             quote.setQuote((String) qQuote);
-            Object qBookName = jTable1.getValueAt(selectedRow, 1); // Fixando a coluna 1 que é o nome do livro
+            Object qBookName = jTable.getValueAt(selectedRow, 1); // Fixando a coluna 1 que é o nome do livro
             String bookName = (String) qBookName;
-            Object qPage = jTable1.getValueAt(selectedRow, 2); // Fixando a coluna 2 que é a página do livro
+            Object qPage = jTable.getValueAt(selectedRow, 2); // Fixando a coluna 2 que é a página do livro
             quote.setBookPage((String) qPage);
             int idQuote = searchIdQuote(quote.getQuote());
             VJFrameSeeQuote screen = new VJFrameSeeQuote(this.user, bookName, quote, idQuote);
             screen.savePointer(mainPointer);
             screen.setVisible(true);
         }
-    }//GEN-LAST:event_jButton5ActionPerformed
+    }//GEN-LAST:event_jButtonSeeQuoteActionPerformed
 
     private void jMenuItem2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem2ActionPerformed
         java.awt.event.ActionEvent evento = null;
-        jButton3ActionPerformed(evento);
+        jButtonDeleteActionPerformed(evento);
     }//GEN-LAST:event_jMenuItem2ActionPerformed
 
     private void jMenuItem1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem1ActionPerformed
-        VJFrameAddQuote screen = new VJFrameAddQuote(jTextField2.getText());
+        VJFrameAddQuote screen = new VJFrameAddQuote(jTextFieldUserName.getText());
         screen.setVisible(true);
     }//GEN-LAST:event_jMenuItem1ActionPerformed
 
     private void jMenuItem3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem3ActionPerformed
-        jButton5ActionPerformed(null);
+        jButtonSeeQuoteActionPerformed(null);
     }//GEN-LAST:event_jMenuItem3ActionPerformed
 
     private void jMenuItem5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem5ActionPerformed
-        jButton9ActionPerformed(null);
+        jButtonManageBookActionPerformed(null);
     }//GEN-LAST:event_jMenuItem5ActionPerformed
 
-    private void jButton7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton7ActionPerformed
+    private void jButtonBackUpActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonBackUpActionPerformed
         if (userObj.getAdministrator()) {
             VJFrameChooseBackUpOption screen = new VJFrameChooseBackUpOption(this.user);
             screen.setVisible(true);   
         } else {
             JOptionPane.showMessageDialog(null,"Apenas usuários administradores podem fazer ou restaurar BackUps!","ERRO!",JOptionPane.ERROR_MESSAGE); 
         }
-    }//GEN-LAST:event_jButton7ActionPerformed
+    }//GEN-LAST:event_jButtonBackUpActionPerformed
 
     private void jMenuItem4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem4ActionPerformed
         VJFrameConfirmsIdentity screenIdentity = new VJFrameConfirmsIdentity(user);
         screenIdentity.setVisible(true);
     }//GEN-LAST:event_jMenuItem4ActionPerformed
 
-    private void jTextField1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextField1KeyPressed
+    private void jTextFieldSearchKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextFieldSearchKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonSearchActionPerformed(keyPressed);
         } 
-    }//GEN-LAST:event_jTextField1KeyPressed
+    }//GEN-LAST:event_jTextFieldSearchKeyPressed
 
-    private void jButton1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton1KeyPressed
+    private void jButtonSearchKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonSearchKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonSearchActionPerformed(keyPressed);
         } 
-    }//GEN-LAST:event_jButton1KeyPressed
+    }//GEN-LAST:event_jButtonSearchKeyPressed
 
     public void savePointer(VJFrameMain pointer) {
         this.mainPointer = pointer;
@@ -627,21 +627,21 @@ public class VJFrameMain extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.ButtonGroup buttonGroup1;
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton5;
-    private javax.swing.JButton jButton6;
-    private javax.swing.JButton jButton7;
-    private javax.swing.JButton jButton8;
-    private javax.swing.JButton jButton9;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
+    private javax.swing.JButton jButtonAdd;
+    private javax.swing.JButton jButtonBackUp;
+    private javax.swing.JButton jButtonDelete;
+    private javax.swing.JButton jButtonExit;
+    private javax.swing.JButton jButtonLogOut;
+    private javax.swing.JButton jButtonManageBook;
+    private javax.swing.JButton jButtonSearch;
+    private javax.swing.JButton jButtonSeeQuote;
+    private javax.swing.JLabel jLabelSearchAccountant;
+    private javax.swing.JLabel jLabelSearchImage;
     private javax.swing.JMenu jMenu1;
     private javax.swing.JMenu jMenu2;
     private javax.swing.JMenu jMenu3;
     private javax.swing.JMenu jMenu4;
-    private javax.swing.JMenuBar jMenuBar1;
+    private javax.swing.JMenuBar jMenuBar;
     private javax.swing.JMenuItem jMenuItem1;
     private javax.swing.JMenuItem jMenuItem2;
     private javax.swing.JMenuItem jMenuItem3;
@@ -650,12 +650,12 @@ public class VJFrameMain extends javax.swing.JFrame {
     private javax.swing.JMenuItem jMenuItem6;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
-    private javax.swing.JRadioButton jRadioButton1;
-    private javax.swing.JRadioButton jRadioButton2;
+    private javax.swing.JRadioButton jRadioButtonBook;
+    private javax.swing.JRadioButton jRadioButtonQuote;
     private javax.swing.JScrollPane jScrollPane2;
-    private javax.swing.JTable jTable1;
-    private javax.swing.JTextField jTextField1;
-    private javax.swing.JTextField jTextField2;
-    private javax.swing.JTextField jTextField3;
+    private javax.swing.JTable jTable;
+    private javax.swing.JTextField jTextFieldSearch;
+    private javax.swing.JTextField jTextFieldUserName;
+    private javax.swing.JTextField jTextFieldjLabelSearchAccountant;
     // End of variables declaration//GEN-END:variables
 }

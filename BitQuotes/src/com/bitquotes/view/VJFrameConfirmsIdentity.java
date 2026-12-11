@@ -36,10 +36,10 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         jPanel2 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
-        jPasswordField1 = new javax.swing.JPasswordField();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
+        jLabelPassword = new javax.swing.JLabel();
+        jPasswordField = new javax.swing.JPasswordField();
+        jButtonEnter = new javax.swing.JButton();
+        jButtonCancel = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Bit Quotes - Confirmação de Usuário");
@@ -49,41 +49,41 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
         jPanel2.setBackground(new java.awt.Color(252, 252, 252));
         jPanel2.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Confirmação de Identidade", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Arial", 1, 16))); // NOI18N
 
-        jLabel1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jLabel1.setText("Digite a sua senha:");
+        jLabelPassword.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jLabelPassword.setText("Digite a sua senha:");
 
-        jPasswordField1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jPasswordField1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jPasswordField.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jPasswordField.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jPasswordField1KeyPressed(evt);
+                jPasswordFieldKeyPressed(evt);
             }
         });
 
-        jButton1.setBackground(new java.awt.Color(252, 252, 252));
-        jButton1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton1.setText("Entrar");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
+        jButtonEnter.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonEnter.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonEnter.setText("Entrar");
+        jButtonEnter.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
+                jButtonEnterActionPerformed(evt);
             }
         });
-        jButton1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonEnter.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton1KeyPressed(evt);
+                jButtonEnterKeyPressed(evt);
             }
         });
 
-        jButton2.setBackground(new java.awt.Color(252, 252, 252));
-        jButton2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton2.setText("Cancelar");
-        jButton2.addActionListener(new java.awt.event.ActionListener() {
+        jButtonCancel.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonCancel.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonCancel.setText("Cancelar");
+        jButtonCancel.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton2ActionPerformed(evt);
+                jButtonCancelActionPerformed(evt);
             }
         });
-        jButton2.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonCancel.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton2KeyPressed(evt);
+                jButtonCancelKeyPressed(evt);
             }
         });
 
@@ -95,14 +95,14 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
                 .addContainerGap()
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(jPanel2Layout.createSequentialGroup()
-                        .addComponent(jLabel1)
+                        .addComponent(jLabelPassword)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jPasswordField1, javax.swing.GroupLayout.DEFAULT_SIZE, 292, Short.MAX_VALUE))
+                        .addComponent(jPasswordField, javax.swing.GroupLayout.DEFAULT_SIZE, 292, Short.MAX_VALUE))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
                         .addGap(0, 0, Short.MAX_VALUE)
-                        .addComponent(jButton2)
+                        .addComponent(jButtonCancel)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton1)))
+                        .addComponent(jButtonEnter)))
                 .addContainerGap())
         );
         jPanel2Layout.setVerticalGroup(
@@ -110,12 +110,12 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel1)
-                    .addComponent(jPasswordField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jLabelPassword)
+                    .addComponent(jPasswordField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton1)
-                    .addComponent(jButton2))
+                    .addComponent(jButtonEnter)
+                    .addComponent(jButtonCancel))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
@@ -150,8 +150,8 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        String password = jPasswordField1.getText();
+    private void jButtonEnterActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonEnterActionPerformed
+        String password = jPasswordField.getText();
         boolean identity = CConfirmsIdentity.confirmsIdentity(this.user, password);
         if (identity) {
             dispose();
@@ -167,38 +167,38 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(null, "Senha Incorreta!","ERRO!",JOptionPane.ERROR_MESSAGE);
         }
 
-    }//GEN-LAST:event_jButton1ActionPerformed
+    }//GEN-LAST:event_jButtonEnterActionPerformed
 
-    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+    private void jButtonCancelActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonCancelActionPerformed
         dispose();
-    }//GEN-LAST:event_jButton2ActionPerformed
+    }//GEN-LAST:event_jButtonCancelActionPerformed
 
-    private void jPasswordField1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jPasswordField1KeyPressed
+    private void jPasswordFieldKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jPasswordFieldKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonEnterActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCancelActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jPasswordField1KeyPressed
+    }//GEN-LAST:event_jPasswordFieldKeyPressed
 
-    private void jButton2KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton2KeyPressed
+    private void jButtonCancelKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonCancelKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonEnterActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCancelActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton2KeyPressed
+    }//GEN-LAST:event_jButtonCancelKeyPressed
 
-    private void jButton1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton1KeyPressed
+    private void jButtonEnterKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonEnterKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonEnterActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCancelActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton1KeyPressed
+    }//GEN-LAST:event_jButtonEnterKeyPressed
 
     /**
      * @param args the command line arguments
@@ -236,11 +236,11 @@ public class VJFrameConfirmsIdentity extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JLabel jLabel1;
+    private javax.swing.JButton jButtonCancel;
+    private javax.swing.JButton jButtonEnter;
+    private javax.swing.JLabel jLabelPassword;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
-    private javax.swing.JPasswordField jPasswordField1;
+    private javax.swing.JPasswordField jPasswordField;
     // End of variables declaration//GEN-END:variables
 }

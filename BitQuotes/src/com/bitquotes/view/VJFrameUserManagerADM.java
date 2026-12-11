@@ -31,7 +31,7 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
     public VJFrameUserManagerADM(String user) {
         initComponents();
         setLocationRelativeTo(null);
-        jTextField1.setText(user);
+        jTextFieldUser.setText(user);
         this.user = user;
         comboBox();
     }
@@ -44,8 +44,8 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
         for(int i = 0; i < userList.size(); i++) {
             userArray[i] = userList.get(i);
         }
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(userArray));
-        jComboBox1.setSelectedItem(this.user);
+        jComboBoxUser.setModel(new javax.swing.DefaultComboBoxModel<>(userArray));
+        jComboBoxUser.setSelectedItem(this.user);
     }
 
     /**
@@ -58,15 +58,15 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
         jPanel1 = new javax.swing.JPanel();
         jPanel2 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        jTextField1 = new javax.swing.JTextField();
+        jTextFieldUser = new javax.swing.JTextField();
         jLabel2 = new javax.swing.JLabel();
         jPanel3 = new javax.swing.JPanel();
-        jLabel3 = new javax.swing.JLabel();
-        jComboBox1 = new javax.swing.JComboBox<>();
-        jButton1 = new javax.swing.JButton();
-        jButton2 = new javax.swing.JButton();
-        jButton5 = new javax.swing.JButton();
-        jButton4 = new javax.swing.JButton();
+        jLabelUser = new javax.swing.JLabel();
+        jComboBoxUser = new javax.swing.JComboBox<>();
+        jButtonEditUser = new javax.swing.JButton();
+        jButtonDeleteUser = new javax.swing.JButton();
+        jButtonAddUser = new javax.swing.JButton();
+        jButtonClose = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Bit Quotes - Gerenciador de Usuário");
@@ -80,11 +80,11 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
         jLabel1.setForeground(new java.awt.Color(255, 255, 255));
         jLabel1.setText("Usuário logado como");
 
-        jTextField1.setEditable(false);
-        jTextField1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jTextField1.addActionListener(new java.awt.event.ActionListener() {
+        jTextFieldUser.setEditable(false);
+        jTextFieldUser.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jTextFieldUser.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jTextField1ActionPerformed(evt);
+                jTextFieldUserActionPerformed(evt);
             }
         });
 
@@ -100,7 +100,7 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
                 .addContainerGap()
                 .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, 217, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(jTextFieldUser, javax.swing.GroupLayout.PREFERRED_SIZE, 217, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jLabel2)
                 .addContainerGap(292, Short.MAX_VALUE))
@@ -111,69 +111,69 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
                 .addGap(0, 0, Short.MAX_VALUE)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel1)
-                    .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jTextFieldUser, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel2)))
         );
 
         jPanel3.setBackground(new java.awt.Color(252, 252, 252));
         jPanel3.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Usuários do sistema", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Arial", 1, 16))); // NOI18N
 
-        jLabel3.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jLabel3.setText("Usuários do sistema:");
+        jLabelUser.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jLabelUser.setText("Usuários do sistema:");
 
-        jComboBox1.setBackground(new java.awt.Color(252, 252, 252));
-        jComboBox1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
-        jComboBox1.addActionListener(new java.awt.event.ActionListener() {
+        jComboBoxUser.setBackground(new java.awt.Color(252, 252, 252));
+        jComboBoxUser.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jComboBoxUser.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
+        jComboBoxUser.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jComboBox1ActionPerformed(evt);
+                jComboBoxUserActionPerformed(evt);
             }
         });
-        jComboBox1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jComboBoxUser.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jComboBox1KeyPressed(evt);
-            }
-        });
-
-        jButton1.setBackground(new java.awt.Color(252, 252, 252));
-        jButton1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton1.setText("Editar Usuário");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
-            }
-        });
-        jButton1.addKeyListener(new java.awt.event.KeyAdapter() {
-            public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton1KeyPressed(evt);
+                jComboBoxUserKeyPressed(evt);
             }
         });
 
-        jButton2.setBackground(new java.awt.Color(252, 252, 252));
-        jButton2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton2.setText("Excluir Usuário");
-        jButton2.addActionListener(new java.awt.event.ActionListener() {
+        jButtonEditUser.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonEditUser.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonEditUser.setText("Editar Usuário");
+        jButtonEditUser.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton2ActionPerformed(evt);
+                jButtonEditUserActionPerformed(evt);
             }
         });
-        jButton2.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonEditUser.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton2KeyPressed(evt);
+                jButtonEditUserKeyPressed(evt);
             }
         });
 
-        jButton5.setBackground(new java.awt.Color(252, 252, 252));
-        jButton5.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton5.setText("Adicionar Usuário");
-        jButton5.addActionListener(new java.awt.event.ActionListener() {
+        jButtonDeleteUser.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonDeleteUser.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonDeleteUser.setText("Excluir Usuário");
+        jButtonDeleteUser.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton5ActionPerformed(evt);
+                jButtonDeleteUserActionPerformed(evt);
             }
         });
-        jButton5.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonDeleteUser.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton5KeyPressed(evt);
+                jButtonDeleteUserKeyPressed(evt);
+            }
+        });
+
+        jButtonAddUser.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonAddUser.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonAddUser.setText("Adicionar Usuário");
+        jButtonAddUser.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButtonAddUserActionPerformed(evt);
+            }
+        });
+        jButtonAddUser.addKeyListener(new java.awt.event.KeyAdapter() {
+            public void keyPressed(java.awt.event.KeyEvent evt) {
+                jButtonAddUserKeyPressed(evt);
             }
         });
 
@@ -183,18 +183,18 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
             jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addGap(12, 12, 12)
-                .addComponent(jLabel3)
+                .addComponent(jLabelUser)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addComponent(jButton5)
+                        .addComponent(jButtonAddUser)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton1)
+                        .addComponent(jButtonEditUser)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButton2)
+                        .addComponent(jButtonDeleteUser)
                         .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                     .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addComponent(jComboBox1, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addComponent(jComboBoxUser, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addGap(37, 37, 37))))
         );
         jPanel3Layout.setVerticalGroup(
@@ -202,27 +202,27 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
             .addGroup(jPanel3Layout.createSequentialGroup()
                 .addGap(34, 34, 34)
                 .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel3)
-                    .addComponent(jComboBox1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jLabelUser)
+                    .addComponent(jComboBoxUser, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton1)
-                    .addComponent(jButton2)
-                    .addComponent(jButton5))
+                    .addComponent(jButtonEditUser)
+                    .addComponent(jButtonDeleteUser)
+                    .addComponent(jButtonAddUser))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
-        jButton4.setBackground(new java.awt.Color(252, 252, 252));
-        jButton4.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton4.setText("Fechar");
-        jButton4.addActionListener(new java.awt.event.ActionListener() {
+        jButtonClose.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonClose.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonClose.setText("Fechar");
+        jButtonClose.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton4ActionPerformed(evt);
+                jButtonCloseActionPerformed(evt);
             }
         });
-        jButton4.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonClose.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton4KeyPressed(evt);
+                jButtonCloseKeyPressed(evt);
             }
         });
 
@@ -237,7 +237,7 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
                     .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
                         .addGap(0, 0, Short.MAX_VALUE)
-                        .addComponent(jButton4)))
+                        .addComponent(jButtonClose)))
                 .addContainerGap())
         );
         jPanel1Layout.setVerticalGroup(
@@ -246,7 +246,7 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
                 .addContainerGap()
                 .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jButton4)
+                .addComponent(jButtonClose)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
         );
@@ -265,68 +265,68 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jComboBox1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jComboBox1ActionPerformed
+    private void jComboBoxUserActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jComboBoxUserActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jComboBox1ActionPerformed
+    }//GEN-LAST:event_jComboBoxUserActionPerformed
 
-    private void jTextField1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextField1ActionPerformed
+    private void jTextFieldUserActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextFieldUserActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jTextField1ActionPerformed
+    }//GEN-LAST:event_jTextFieldUserActionPerformed
 
-    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4ActionPerformed
+    private void jButtonCloseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonCloseActionPerformed
         dispose();
-    }//GEN-LAST:event_jButton4ActionPerformed
+    }//GEN-LAST:event_jButtonCloseActionPerformed
 
-    private void jButton5ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton5ActionPerformed
+    private void jButtonAddUserActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonAddUserActionPerformed
         VJFrameAddUser screen = new VJFrameAddUser(this.user);
         dispose();
         screen.setVisible(true);
-    }//GEN-LAST:event_jButton5ActionPerformed
+    }//GEN-LAST:event_jButtonAddUserActionPerformed
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
-        String userJComboBox = jComboBox1.getSelectedItem().toString();
+    private void jButtonEditUserActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonEditUserActionPerformed
+        String userJComboBox = jComboBoxUser.getSelectedItem().toString();
         VJFrameEditUser screen = new VJFrameEditUser(userJComboBox, this.user);
         dispose();
         screen.setVisible(true);
-    }//GEN-LAST:event_jButton1ActionPerformed
+    }//GEN-LAST:event_jButtonEditUserActionPerformed
 
-    private void jButton4KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton4KeyPressed
+    private void jButtonCloseKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonCloseKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton4ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton4KeyPressed
+    }//GEN-LAST:event_jButtonCloseKeyPressed
 
-    private void jComboBox1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jComboBox1KeyPressed
+    private void jComboBoxUserKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jComboBoxUserKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton4ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jComboBox1KeyPressed
+    }//GEN-LAST:event_jComboBoxUserKeyPressed
 
-    private void jButton5KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton5KeyPressed
+    private void jButtonAddUserKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonAddUserKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton4ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton5KeyPressed
+    }//GEN-LAST:event_jButtonAddUserKeyPressed
 
-    private void jButton1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton1KeyPressed
+    private void jButtonEditUserKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonEditUserKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton4ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton1KeyPressed
+    }//GEN-LAST:event_jButtonEditUserKeyPressed
 
-    private void jButton2KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton2KeyPressed
+    private void jButtonDeleteUserKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonDeleteUserKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton4ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton2KeyPressed
+    }//GEN-LAST:event_jButtonDeleteUserKeyPressed
 
-    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
-        String user = jComboBox1.getSelectedItem().toString();
+    private void jButtonDeleteUserActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonDeleteUserActionPerformed
+        String user = jComboBoxUser.getSelectedItem().toString();
         boolean confirmationDelete = confirmationButton();
         boolean check = CCheckPermissionDeleteUser.checkPermissionDeleteUser(user);
         if (check) {
@@ -343,7 +343,7 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
                 }
             }
         }
-    }//GEN-LAST:event_jButton2ActionPerformed
+    }//GEN-LAST:event_jButtonDeleteUserActionPerformed
 
     private boolean confirmationButton() {
         Object[] opcoes = {"Excluir", "Cancelar"};
@@ -404,17 +404,17 @@ public class VJFrameUserManagerADM extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton4;
-    private javax.swing.JButton jButton5;
-    private javax.swing.JComboBox<String> jComboBox1;
+    private javax.swing.JButton jButtonAddUser;
+    private javax.swing.JButton jButtonClose;
+    private javax.swing.JButton jButtonDeleteUser;
+    private javax.swing.JButton jButtonEditUser;
+    private javax.swing.JComboBox<String> jComboBoxUser;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
-    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabelUser;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
-    private javax.swing.JTextField jTextField1;
+    private javax.swing.JTextField jTextFieldUser;
     // End of variables declaration//GEN-END:variables
 }

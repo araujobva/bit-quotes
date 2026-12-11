@@ -34,8 +34,8 @@ public class VJFrameEditBook extends javax.swing.JFrame {
         this.bookName = bookName;
         this.authorName = authorName;
         this.user = user;
-        jTextField1.setText(this.bookName);
-        jTextField2.setText(this.authorName);
+        jTextFieldBookName.setText(this.bookName);
+        jTextFieldAuthorName.setText(this.authorName);
     }
 
     /**
@@ -46,12 +46,12 @@ public class VJFrameEditBook extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
-        jLabel2 = new javax.swing.JLabel();
-        jTextField1 = new javax.swing.JTextField();
-        jTextField2 = new javax.swing.JTextField();
-        jToggleButton1 = new javax.swing.JToggleButton();
-        jButton1 = new javax.swing.JButton();
+        jLabelBookName = new javax.swing.JLabel();
+        jLabelAuthorName = new javax.swing.JLabel();
+        jTextFieldBookName = new javax.swing.JTextField();
+        jTextFieldAuthorName = new javax.swing.JTextField();
+        jToggleButtonSave = new javax.swing.JToggleButton();
+        jButtonClose = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Bit Quote - Edição de Livro");
@@ -60,51 +60,51 @@ public class VJFrameEditBook extends javax.swing.JFrame {
         jPanel1.setBackground(new java.awt.Color(252, 252, 252));
         jPanel1.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Edição de Livro", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Arial", 1, 16))); // NOI18N
 
-        jLabel1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jLabel1.setText("Nome do Livro:");
+        jLabelBookName.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jLabelBookName.setText("Nome do Livro:");
 
-        jLabel2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jLabel2.setText("Nome do Autor:");
+        jLabelAuthorName.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jLabelAuthorName.setText("Nome do Autor:");
 
-        jTextField1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jTextField1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jTextFieldBookName.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jTextFieldBookName.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jTextField1KeyPressed(evt);
+                jTextFieldBookNameKeyPressed(evt);
             }
         });
 
-        jTextField2.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jTextField2.addKeyListener(new java.awt.event.KeyAdapter() {
+        jTextFieldAuthorName.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jTextFieldAuthorName.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jTextField2KeyPressed(evt);
+                jTextFieldAuthorNameKeyPressed(evt);
             }
         });
 
-        jToggleButton1.setBackground(new java.awt.Color(252, 252, 252));
-        jToggleButton1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jToggleButton1.setText("Salvar");
-        jToggleButton1.addActionListener(new java.awt.event.ActionListener() {
+        jToggleButtonSave.setBackground(new java.awt.Color(252, 252, 252));
+        jToggleButtonSave.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jToggleButtonSave.setText("Salvar");
+        jToggleButtonSave.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jToggleButton1ActionPerformed(evt);
+                jToggleButtonSaveActionPerformed(evt);
             }
         });
-        jToggleButton1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jToggleButtonSave.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jToggleButton1KeyPressed(evt);
+                jToggleButtonSaveKeyPressed(evt);
             }
         });
 
-        jButton1.setBackground(new java.awt.Color(252, 252, 252));
-        jButton1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton1.setText("Fechar");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
+        jButtonClose.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonClose.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonClose.setText("Fechar");
+        jButtonClose.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
+                jButtonCloseActionPerformed(evt);
             }
         });
-        jButton1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonClose.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton1KeyPressed(evt);
+                jButtonCloseKeyPressed(evt);
             }
         });
 
@@ -117,17 +117,17 @@ public class VJFrameEditBook extends javax.swing.JFrame {
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
                         .addGap(0, 0, Short.MAX_VALUE)
-                        .addComponent(jButton1)
+                        .addComponent(jButtonClose)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jToggleButton1))
+                        .addComponent(jToggleButtonSave))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(jLabel2)
+                        .addComponent(jLabelAuthorName)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jTextField2, javax.swing.GroupLayout.DEFAULT_SIZE, 440, Short.MAX_VALUE))
+                        .addComponent(jTextFieldAuthorName, javax.swing.GroupLayout.DEFAULT_SIZE, 440, Short.MAX_VALUE))
                     .addGroup(jPanel1Layout.createSequentialGroup()
-                        .addComponent(jLabel1)
+                        .addComponent(jLabelBookName)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jTextField1)))
+                        .addComponent(jTextFieldBookName)))
                 .addContainerGap())
         );
         jPanel1Layout.setVerticalGroup(
@@ -135,16 +135,16 @@ public class VJFrameEditBook extends javax.swing.JFrame {
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addGap(19, 19, 19)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel1)
-                    .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jLabelBookName)
+                    .addComponent(jTextFieldBookName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel2)
-                    .addComponent(jTextField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jLabelAuthorName)
+                    .addComponent(jTextFieldAuthorName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jToggleButton1)
-                    .addComponent(jButton1))
+                    .addComponent(jToggleButtonSave)
+                    .addComponent(jButtonClose))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
@@ -162,16 +162,16 @@ public class VJFrameEditBook extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+    private void jButtonCloseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonCloseActionPerformed
         dispose();
         VJFrameManageBook screen = new VJFrameManageBook(this.user);
         screen.setVisible(true);
-    }//GEN-LAST:event_jButton1ActionPerformed
+    }//GEN-LAST:event_jButtonCloseActionPerformed
 
-    private void jToggleButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jToggleButton1ActionPerformed
-        if(jTextField1.getText().trim().isEmpty()) {
+    private void jToggleButtonSaveActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jToggleButtonSaveActionPerformed
+        if(jTextFieldBookName.getText().trim().isEmpty()) {
             JOptionPane.showMessageDialog(null,"Preencha o campo do nome do livro!","ERRO!",JOptionPane.ERROR_MESSAGE);
-        } else if(jTextField2.getText().trim().isEmpty()) {
+        } else if(jTextFieldAuthorName.getText().trim().isEmpty()) {
             JOptionPane.showMessageDialog(null,"Preencha o campo do nome do autor!","ERRO!",JOptionPane.ERROR_MESSAGE);
         } else {
             MBook objBookOld = new MBook();
@@ -179,12 +179,12 @@ public class VJFrameEditBook extends javax.swing.JFrame {
             objBookOld.setName(this.bookName);
             objBookOld.setAuthor(this.authorName);
             objBookOld.setUserName(this.user);
-            objBookNew.setName(jTextField1.getText().trim());
-            objBookNew.setAuthor(jTextField2.getText().trim());
+            objBookNew.setName(jTextFieldBookName.getText().trim());
+            objBookNew.setAuthor(jTextFieldAuthorName.getText().trim());
             boolean verification = CManageBook.updateBook(objBookNew, objBookOld);
             if (verification) {
-                jTextField1.setText(null);
-                jTextField2.setText(null);
+                jTextFieldBookName.setText(null);
+                jTextFieldAuthorName.setText(null);
                 mainPointer.clickButton();
                 JOptionPane.showMessageDialog(null, "Livro editado com sucesso!", "SUCESSO!", JOptionPane.INFORMATION_MESSAGE);
                 dispose();
@@ -192,47 +192,47 @@ public class VJFrameEditBook extends javax.swing.JFrame {
                 screen.setVisible(true);
             }     
         }
-    }//GEN-LAST:event_jToggleButton1ActionPerformed
+    }//GEN-LAST:event_jToggleButtonSaveActionPerformed
 
     public void savePointer(VJFrameMain pointer) {
         this.mainPointer = pointer;
     }
     
-    private void jTextField1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextField1KeyPressed
+    private void jTextFieldBookNameKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextFieldBookNameKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jToggleButton1ActionPerformed(keyPressed);
+            jToggleButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jTextField1KeyPressed
+    }//GEN-LAST:event_jTextFieldBookNameKeyPressed
 
-    private void jTextField2KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextField2KeyPressed
+    private void jTextFieldAuthorNameKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextFieldAuthorNameKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jToggleButton1ActionPerformed(keyPressed);
+            jToggleButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jTextField2KeyPressed
+    }//GEN-LAST:event_jTextFieldAuthorNameKeyPressed
 
-    private void jButton1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton1KeyPressed
+    private void jButtonCloseKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonCloseKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jToggleButton1ActionPerformed(keyPressed);
+            jToggleButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton1KeyPressed
+    }//GEN-LAST:event_jButtonCloseKeyPressed
 
-    private void jToggleButton1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jToggleButton1KeyPressed
+    private void jToggleButtonSaveKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jToggleButtonSaveKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jToggleButton1ActionPerformed(keyPressed);
+            jToggleButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton1ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jToggleButton1KeyPressed
+    }//GEN-LAST:event_jToggleButtonSaveKeyPressed
 
     /**
      * @param args the command line arguments
@@ -270,12 +270,12 @@ public class VJFrameEditBook extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
+    private javax.swing.JButton jButtonClose;
+    private javax.swing.JLabel jLabelAuthorName;
+    private javax.swing.JLabel jLabelBookName;
     private javax.swing.JPanel jPanel1;
-    private javax.swing.JTextField jTextField1;
-    private javax.swing.JTextField jTextField2;
-    private javax.swing.JToggleButton jToggleButton1;
+    private javax.swing.JTextField jTextFieldAuthorName;
+    private javax.swing.JTextField jTextFieldBookName;
+    private javax.swing.JToggleButton jToggleButtonSave;
     // End of variables declaration//GEN-END:variables
 }

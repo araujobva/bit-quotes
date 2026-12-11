@@ -44,15 +44,15 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
+        jTextAreaQuote = new javax.swing.JTextArea();
         jPanel2 = new javax.swing.JPanel();
-        jLabel2 = new javax.swing.JLabel();
-        jComboBox1 = new javax.swing.JComboBox<>();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jLabel1 = new javax.swing.JLabel();
-        jTextField1 = new javax.swing.JTextField();
-        jButton1 = new javax.swing.JButton();
+        jLabelBook = new javax.swing.JLabel();
+        jComboBoxBook = new javax.swing.JComboBox<>();
+        jButtonClose = new javax.swing.JButton();
+        jButtonSave = new javax.swing.JButton();
+        jLabelPage = new javax.swing.JLabel();
+        jTextFieldPage = new javax.swing.JTextField();
+        jButtonEdit = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         setTitle("Bit Quote - Adicionar Citação");
@@ -61,83 +61,83 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
 
         jScrollPane1.setBackground(new java.awt.Color(252, 252, 252));
 
-        jTextArea1.setBackground(new java.awt.Color(252, 252, 252));
-        jTextArea1.setColumns(20);
-        jTextArea1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jTextArea1.setLineWrap(true);
-        jTextArea1.setRows(5);
-        jScrollPane1.setViewportView(jTextArea1);
+        jTextAreaQuote.setBackground(new java.awt.Color(252, 252, 252));
+        jTextAreaQuote.setColumns(20);
+        jTextAreaQuote.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jTextAreaQuote.setLineWrap(true);
+        jTextAreaQuote.setRows(5);
+        jScrollPane1.setViewportView(jTextAreaQuote);
 
         jPanel2.setBackground(new java.awt.Color(245, 245, 245));
 
-        jLabel2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jLabel2.setText("Livro:");
+        jLabelBook.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jLabelBook.setText("* Livro:");
 
-        jComboBox1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
-        jComboBox1.addActionListener(new java.awt.event.ActionListener() {
+        jComboBoxBook.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jComboBoxBook.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
+        jComboBoxBook.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jComboBox1ActionPerformed(evt);
+                jComboBoxBookActionPerformed(evt);
             }
         });
-        jComboBox1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jComboBoxBook.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jComboBox1KeyPressed(evt);
+                jComboBoxBookKeyPressed(evt);
             }
         });
 
-        jButton2.setBackground(new java.awt.Color(252, 252, 252));
-        jButton2.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton2.setText("Fechar");
-        jButton2.addActionListener(new java.awt.event.ActionListener() {
+        jButtonClose.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonClose.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonClose.setText("Fechar");
+        jButtonClose.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton2ActionPerformed(evt);
+                jButtonCloseActionPerformed(evt);
             }
         });
-        jButton2.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonClose.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton2KeyPressed(evt);
+                jButtonCloseKeyPressed(evt);
             }
             public void keyReleased(java.awt.event.KeyEvent evt) {
-                jButton2KeyReleased(evt);
+                jButtonCloseKeyReleased(evt);
             }
         });
 
-        jButton3.setBackground(new java.awt.Color(252, 252, 252));
-        jButton3.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton3.setText("Salvar");
-        jButton3.addActionListener(new java.awt.event.ActionListener() {
+        jButtonSave.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonSave.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonSave.setText("Salvar");
+        jButtonSave.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton3ActionPerformed(evt);
+                jButtonSaveActionPerformed(evt);
             }
         });
-        jButton3.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonSave.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton3KeyPressed(evt);
+                jButtonSaveKeyPressed(evt);
             }
         });
 
-        jLabel1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jLabel1.setText("* Página:");
+        jLabelPage.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jLabelPage.setText("* Página:");
 
-        jTextField1.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
-        jTextField1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jTextFieldPage.setFont(new java.awt.Font("Arial", 0, 16)); // NOI18N
+        jTextFieldPage.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jTextField1KeyPressed(evt);
+                jTextFieldPageKeyPressed(evt);
             }
         });
 
-        jButton1.setBackground(new java.awt.Color(252, 252, 252));
-        jButton1.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
-        jButton1.setText("Editar Livro");
-        jButton1.addActionListener(new java.awt.event.ActionListener() {
+        jButtonEdit.setBackground(new java.awt.Color(252, 252, 252));
+        jButtonEdit.setFont(new java.awt.Font("Arial", 0, 15)); // NOI18N
+        jButtonEdit.setText("Editar Livro");
+        jButtonEdit.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton1ActionPerformed(evt);
+                jButtonEditActionPerformed(evt);
             }
         });
-        jButton1.addKeyListener(new java.awt.event.KeyAdapter() {
+        jButtonEdit.addKeyListener(new java.awt.event.KeyAdapter() {
             public void keyPressed(java.awt.event.KeyEvent evt) {
-                jButton1KeyPressed(evt);
+                jButtonEditKeyPressed(evt);
             }
         });
 
@@ -147,19 +147,19 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jLabel1)
+                .addComponent(jLabelPage)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(jTextFieldPage, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel2)
+                .addComponent(jLabelBook)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jComboBox1, 0, 599, Short.MAX_VALUE)
+                .addComponent(jComboBoxBook, 0, 587, Short.MAX_VALUE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jButton1)
+                .addComponent(jButtonEdit)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jButton2)
+                .addComponent(jButtonClose)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jButton3)
+                .addComponent(jButtonSave)
                 .addContainerGap())
         );
         jPanel2Layout.setVerticalGroup(
@@ -167,13 +167,13 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jLabel1)
-                    .addComponent(jTextField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jLabel2)
-                    .addComponent(jComboBox1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton1)
-                    .addComponent(jButton2)
-                    .addComponent(jButton3))
+                    .addComponent(jLabelPage)
+                    .addComponent(jTextFieldPage, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jLabelBook)
+                    .addComponent(jComboBoxBook, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jButtonEdit)
+                    .addComponent(jButtonClose)
+                    .addComponent(jButtonSave))
                 .addContainerGap())
         );
 
@@ -209,37 +209,37 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+    private void jButtonCloseActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonCloseActionPerformed
         dispose();
-    }//GEN-LAST:event_jButton2ActionPerformed
+    }//GEN-LAST:event_jButtonCloseActionPerformed
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void jButtonSaveActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonSaveActionPerformed
         try {
-            if (jTextArea1.getText().trim().isEmpty()) {
+            if (jTextAreaQuote.getText().trim().isEmpty()) {
                 JOptionPane.showMessageDialog(null, "Preencha o campo de citação!", "ERRO!", JOptionPane.ERROR_MESSAGE);
-            } else if (jTextField1.getText().trim().isEmpty()) {
+            } else if (jTextFieldPage.getText().trim().isEmpty()) {
                 JOptionPane.showMessageDialog(null, "Preencha o campo da página!", "ERRO!", JOptionPane.ERROR_MESSAGE);
             } else {
                 MQuote objQuote = new MQuote();
-                objQuote.setQuote(jTextArea1.getText().trim());
-                objQuote.setBookPage(jTextField1.getText().trim());
-                objQuote.setId(CSearchBook.cSearchIdBook(jComboBox1.getSelectedItem().toString(), user));
+                objQuote.setQuote(jTextAreaQuote.getText().trim());
+                objQuote.setBookPage(jTextFieldPage.getText().trim());
+                objQuote.setId(CSearchBook.cSearchIdBook(jComboBoxBook.getSelectedItem().toString(), user));
                 objQuote.setUserOwner(this.user);
                 boolean verification = CAdd.addQuote(objQuote);
                 if (verification) {
-                    jTextArea1.setText(null);
-                    jTextField1.setText(null);
+                    jTextAreaQuote.setText(null);
+                    jTextFieldPage.setText(null);
                     JOptionPane.showMessageDialog(null, "Citação adiciona com sucesso!", "SUCESSO!", JOptionPane.INFORMATION_MESSAGE);
                 }
             }
         } catch (Exception ex) {
             JOptionPane.showMessageDialog(null,"Seleciona um livro!\nCaso não tenha nenhum livro, volte a tela inicial e adicione livros no botão GERENCIAR LIVROS","ERRO!",JOptionPane.ERROR_MESSAGE);
         }
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_jButtonSaveActionPerformed
 
-    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+    private void jButtonEditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonEditActionPerformed
         try {
-            String bookName = jComboBox1.getSelectedItem().toString();
+            String bookName = jComboBoxBook.getSelectedItem().toString();
             VJFrameManageBook screen = new VJFrameManageBook(this.user, bookName);
             dispose();
             screen.setVisible(true);            
@@ -247,60 +247,60 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(null,"Seleciona um livro!\nCaso não tenha nenhum livro, volte a tela inicial e adicione livros no botão GERENCIAR LIVROS","ERRO!",JOptionPane.ERROR_MESSAGE);
         }
 
-    }//GEN-LAST:event_jButton1ActionPerformed
+    }//GEN-LAST:event_jButtonEditActionPerformed
 
-    private void jComboBox1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jComboBox1ActionPerformed
+    private void jComboBoxBookActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jComboBoxBookActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jComboBox1ActionPerformed
+    }//GEN-LAST:event_jComboBoxBookActionPerformed
 
-    private void jTextField1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextField1KeyPressed
+    private void jTextFieldPageKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jTextFieldPageKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton3ActionPerformed(keyPressed);
+            jButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jTextField1KeyPressed
+    }//GEN-LAST:event_jTextFieldPageKeyPressed
 
-    private void jButton1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton1KeyPressed
+    private void jButtonEditKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonEditKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton3ActionPerformed(keyPressed);
+            jButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton1KeyPressed
+    }//GEN-LAST:event_jButtonEditKeyPressed
 
-    private void jButton2KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton2KeyPressed
+    private void jButtonCloseKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonCloseKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton3ActionPerformed(keyPressed);
+            jButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton2KeyPressed
+    }//GEN-LAST:event_jButtonCloseKeyPressed
 
-    private void jButton2KeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton2KeyReleased
+    private void jButtonCloseKeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonCloseKeyReleased
         // TODO add your handling code here:
-    }//GEN-LAST:event_jButton2KeyReleased
+    }//GEN-LAST:event_jButtonCloseKeyReleased
 
-    private void jButton3KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButton3KeyPressed
+    private void jButtonSaveKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jButtonSaveKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton3ActionPerformed(keyPressed);
+            jButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jButton3KeyPressed
+    }//GEN-LAST:event_jButtonSaveKeyPressed
 
-    private void jComboBox1KeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jComboBox1KeyPressed
+    private void jComboBoxBookKeyPressed(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_jComboBoxBookKeyPressed
         java.awt.event.ActionEvent keyPressed = new java.awt.event.ActionEvent(this, 0, "");
         if (evt.getKeyCode() == KeyEvent.VK_ENTER) {
-            jButton3ActionPerformed(keyPressed);
+            jButtonSaveActionPerformed(keyPressed);
         } else if (evt.getKeyCode() == KeyEvent.VK_ESCAPE) {
-            jButton2ActionPerformed(keyPressed);
+            jButtonCloseActionPerformed(keyPressed);
         }
-    }//GEN-LAST:event_jComboBox1KeyPressed
+    }//GEN-LAST:event_jComboBoxBookKeyPressed
 
     //Carregando o JComboBox com dados dos nomes dos livros persistidos no banco de dados.
     private void comboBox(String user) {         
@@ -310,7 +310,7 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
         for(int i = 0; i < bookList.size(); i++) {
             bookNameArray[i] = bookList.get(i).getName();
         }
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(bookNameArray));
+        jComboBoxBook.setModel(new javax.swing.DefaultComboBoxModel<>(bookNameArray));
     }   
     
     /**
@@ -349,16 +349,16 @@ public class VJFrameAddQuote extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JComboBox<String> jComboBox1;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JLabel jLabel2;
+    private javax.swing.JButton jButtonClose;
+    private javax.swing.JButton jButtonEdit;
+    private javax.swing.JButton jButtonSave;
+    private javax.swing.JComboBox<String> jComboBoxBook;
+    private javax.swing.JLabel jLabelBook;
+    private javax.swing.JLabel jLabelPage;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
     private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
-    private javax.swing.JTextField jTextField1;
+    private javax.swing.JTextArea jTextAreaQuote;
+    private javax.swing.JTextField jTextFieldPage;
     // End of variables declaration//GEN-END:variables
 }
